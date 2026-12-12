@@ -2,7 +2,10 @@
 
 **Platform Engineer** building internal developer platforms and fixing core engines. Rust, Python, Kubernetes, AWS — focused on distributed systems, cloud cost, and deep-level debugging. I merge code into the Delta Lake kernel and build GPU chargeback systems.
 
-[Portfolio](https://tabishsayyed.shipstatic.com/) · [LinkedIn](https://www.linkedin.com/in/tabish-9a033b200/) · [Hugging Face](https://huggingface.co/SayyedTabish) · [Email](mailto:tabishsayyed.302@gmail.com)
+# Tabish Sayyed
+**[View my Platform Engineering Portfolio](https://tabishsayyed.shipstatic.com/)**
+
+ · [LinkedIn](https://www.linkedin.com/in/tabish-9a033b200/) · [Hugging Face](https://huggingface.co/SayyedTabish) · [Email](mailto:tabishsayyed.302@gmail.com)
 
 ---
 
